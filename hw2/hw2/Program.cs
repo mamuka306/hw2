@@ -103,12 +103,12 @@ else
 
 //Fibonacci Sequence
 Console.Write("Enter n: ");
-int n = int.Parse(Console.ReadLine()!);
+int k = int.Parse(Console.ReadLine()!);
 
 int c = 0;
 int d = 1;
 
-for (int i = 0; i < n; i++)
+for (int i = 0; i < k; i++)
 {
     Console.Write(c + " ");
     int temp = c + d;
