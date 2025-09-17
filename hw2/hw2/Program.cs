@@ -24,23 +24,33 @@ for(int i=0; i <= 20; i++)
 }
 
 //Multiplication Table
+Console.Write("Enter n: ");
+int n = int.Parse(Console.ReadLine()!);
+
+for (int i = 1; i <= 9; i++)
+{
+    Console.WriteLine($"{n} x {i} = {n * i}");
+}
 
 
 //Reverse Numbers
-for(int i=10; i > 0; i--)
+for (int i=10; i > 0; i--)
 {
     Console.WriteLine(i);
 }
 
 //Factorial
-//int n = 5;
+Console.Write("Enter n: ");
+int n = int.Parse(Console.ReadLine()!);
 
-//for(int i=0; i < n; i++)
-//{
+long factorial = 1;
 
-//}
+for (int i = 1; i <= n; i++)
+{
+    factorial *= i;
+}
 
-//Console.WriteLine($"Factorial: {n}");
+Console.WriteLine("Factorial = " + factorial);
 
 //Repeat Character
 for (int i=0;i < 10; i++)
@@ -73,16 +83,37 @@ while (input != correctPassword);
 Console.WriteLine("Correct!");
 
 //Palindrome Number Check
-//Console.Write("Enter a number: ");
-//string input1 = Console.ReadLine();
+Console.Write("Enter a number: ");
+string input1 = Console.ReadLine();
 
-//string reversed = reversed(input1);
+string reversed = "";
+for (int i = input1.Length - 1; i >= 0; i--)
+{
+    reversed += input1[i];
+}
 
-//if (input == reversed)
-//{
-//    Console.WriteLine("Palindrome");
-//}
-//else
-//{
-//    Console.WriteLine("Not Palindrome");
-//}
+if (input == reversed)
+{
+    Console.WriteLine("Palindrome");
+}
+else
+{
+    Console.WriteLine("Not Palindrome");
+}
+
+//Fibonacci Sequence
+Console.Write("Enter n: ");
+int n = int.Parse(Console.ReadLine()!);
+
+int c = 0;
+int d = 1;
+
+for (int i = 0; i < n; i++)
+{
+    Console.Write(c + " ");
+    int temp = c + d;
+    c = d;
+    d = temp;
+}
+
+Console.WriteLine();
